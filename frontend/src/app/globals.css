@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* BACKGROUND: Very soft blue-grey (Slate-50) */
+  --background: #f8fafc; 
+  /* FOREGROUND: Deep Slate (Slate-900) - Softer than pure black */
+  --foreground: #0f172a; 
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased; /* Makes text look crisp on light mode */
+}
+
+/* Custom Scrollbar - Modern Minimalist */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; /* Slate-300 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* Slate-400 */
+}
+
+/* Utility for glass panels (Updated for Light Mode) */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8); /* Slate-200 */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
